@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.venv/
+dataset/
+checkpoints/
+runs/
+results/
+*.pt
+*.pth
+*.safetensors
+# Merge into your existing root .gitignore; keep other custom rules.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-global/
+.env
+.env.*
+!.env.example
+/dataset/
+/checkpoints/
+/runs/
+/results/
+*.pt
+*.pth
+*.safetensors
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+# Keep the published docs/ and benchmarks/ folders tracked.
+

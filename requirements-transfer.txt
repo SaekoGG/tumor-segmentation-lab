@@ -1,0 +1,2 @@
+# Only needed for the existing ResNet18 U-Net variants.
+segmentation-models-pytorch

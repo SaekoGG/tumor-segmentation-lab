@@ -1,0 +1,10 @@
+run_name,model_name,split,images,epoch,image_size,threshold,dice_mean,iou_mean,dice_median,recall_positive_mean,precision_mean_defined,missed_positive_images,empty_predictions_on_positive,small_area_images,small_area_dice,small_area_recall,small_area_missed_images
+unet_resnet18_pretrained,unet-resnet18,valid,429,26,256,0.5,0.8027,0.7044,0.8662,0.8382,0.8087,11,0,32,0.7133,0.8947,2
+unet_resnet18_scratch,unet-resnet18,valid,429,35,256,0.5,0.7915,0.6893,0.861,0.8243,0.8062,10,1,32,0.683,0.8849,2
+unet_resnet18_pretrained_512,unet-resnet18,valid,429,24,512,0.5,0.7895,0.6893,0.8576,0.8295,0.8016,13,4,32,0.6808,0.8768,3
+unet_plusplus_v3,unet-plusplus,valid,429,36,256,0.5,0.7704,0.6661,0.8525,0.8051,0.7984,14,6,32,0.6368,0.8387,4
+attention_unet_v3,attention-unet,valid,429,46,256,0.5,0.7682,0.6659,0.8536,0.8083,0.7982,19,13,32,0.6792,0.8736,3
+transunet_v3,transunet,valid,429,50,256,0.5,0.7632,0.6541,0.8352,0.7853,0.7854,12,0,32,0.6564,0.8306,4
+unet_lite_v2,unet-lite,valid,429,47,256,0.5,0.7592,0.6565,0.8457,0.7643,0.8309,21,14,32,0.6752,0.8068,4
+unet_wide_v2,unet-wide,valid,429,41,256,0.5,0.7469,0.6372,0.8243,0.7558,0.8187,19,12,32,0.6555,0.8439,3
+unet_lite_512,unet-lite,valid,429,30,512,0.5,0.7208,0.6097,0.8085,0.7586,0.7686,20,12,32,0.6156,0.8062,3

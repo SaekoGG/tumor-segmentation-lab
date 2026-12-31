@@ -1,0 +1,6 @@
+# Keep your existing CUDA-enabled torch/torchvision installation.
+numpy
+Pillow
+matplotlib
+tqdm
+scikit-image
