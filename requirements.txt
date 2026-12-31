@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+pillow
+scikit-image
+torch
+torchvision
+tqdm
+segmentation-models-pytorch
+kagglehub
